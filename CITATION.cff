@@ -25,4 +25,7 @@ date-released: "2026-10-05"
 references:
   - type: website
     title: "Rishabh Aryan · Scholar Profile"
+    authors:
+      - family-names: Aryan
+        given-names: Rishabh
     url: "https://rishabh-bgp.github.io/scholar-profile/"
