@@ -4,7 +4,7 @@ A public teaching repository for the Python language and five complete programs.
 
 The repository is open source under the [MIT Licence](LICENSE). You may use, copy, modify, and redistribute the notebooks and the documentation, including in a course, provided the copyright notice and the permission notice travel with any substantial copy. Attribution beyond that notice is appreciated and not required. A citation form is in [CITATION.cff](CITATION.cff).
 
-**Author:** Rishabh Aryan  
+**Author:** Er. Rishabh Aryan  
 **Repository:** https://github.com/Rishabh-bgp/NIELIT-PYTHON-  
 **Python:** 3.10 or newer  
 **Dependencies:** none
