@@ -93,6 +93,8 @@ This repository is a selection, not the manual. Readers who want the full langua
 
 [docs/further-reading.md](docs/further-reading.md) maps each section of this course to the matching official page.
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 ## 🔗 Other repositories by Rishabh Aryan
 
 | Repository | Description | Live |
